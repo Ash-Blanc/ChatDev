@@ -1,6 +1,9 @@
 '''
 2048 Game
 '''
+import utils.http_session
+import utils.transport
+import utils.session
 import tkinter as tk
 from game import Game
 class GameApp:
